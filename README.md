@@ -12,7 +12,9 @@ npm run dev        # http://localhost:3000
 npm run build      # static output in /out
 ```
 
-## Deploy (Cloudflare Pages)
+## Deploy (Cloudflare Workers, static assets)
+Cloudflare now steers new projects to Workers, which serves this static export for free.
+- Connect this GitHub repo in the Cloudflare dashboard (Compute > Workers > Create > Import a repository)
 - Build command: `npm run build`
-- Build output directory: `out`
-- Node version: 22 (set `NODE_VERSION=22`)
+- Deploy command: `npx wrangler deploy` (reads `wrangler.jsonc`, which serves the `out` folder)
+- Build variable: `NODE_VERSION` = `22`
