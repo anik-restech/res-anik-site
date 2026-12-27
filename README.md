@@ -5,6 +5,9 @@ Personal website for RES Anik (Rubayat E Shams Anik). Next.js (React), exported 
 ## Edit content
 All text, links and contact details live in `lib/site.js`. Set `visible: true` on a link when that channel is ready.
 
+## Blog
+Posts live in `content/posts/` as Markdown files. See `content/posts/README.md`. Each post page gets its own title, description, canonical link, share tags and structured data (BlogPosting, FAQPage, BreadcrumbList, Person). The build also writes `sitemap.xml`, `robots.txt` and an RSS feed at `/feed.xml`.
+
 ## Run locally
 ```
 npm install
