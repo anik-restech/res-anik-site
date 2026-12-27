@@ -1,11 +1,7 @@
 import './globals.css';
-import { Inter, Manrope } from 'next/font/google';
 import { site, SITE_URL } from '../lib/site';
 import Header from '../components/Header';
 import Footer from '../components/Footer';
-
-const inter = Inter({ subsets: ['latin'], variable: '--font-body', display: 'swap' });
-const manrope = Manrope({ subsets: ['latin'], weight: ['700', '800'], variable: '--font-head', display: 'swap' });
 
 const title = `${site.name} (${site.brand}) | Trade, Policy and AI`;
 const description =
@@ -25,7 +21,15 @@ export const viewport = { width: 'device-width', initialScale: 1, themeColor: '#
 
 export default function RootLayout({ children }) {
   return (
-    <html lang="en-GB" className={`${inter.variable} ${manrope.variable}`}>
+    <html lang="en-GB">
+      <head>
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="" />
+        <link
+          rel="stylesheet"
+          href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@700;800&display=swap"
+        />
+      </head>
       <body>
         <div className="wrap">
           <a className="skip" href="#content">Skip to content</a>
