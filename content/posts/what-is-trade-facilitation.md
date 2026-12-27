@@ -25,7 +25,7 @@ Every container that crosses a border carries paperwork as well as goods. A ship
 
 Those delays hit small firms hardest. A large exporter can afford a customs agent and extra stock. A small food processor or garment supplier often can't. That's why trade facilitation is usually described as a development issue, not just a customs one: it decides who can afford to trade at all.
 
-The WTO's own economists estimated in 2015 that fully putting the Trade Facilitation Agreement into practice could cut trade costs by an average of **14.3%**. That's a bigger effect than many tariff cuts.
+The WTO's own economists estimated in 2015 that fully putting the Trade Facilitation Agreement into practice could cut trade costs by an average of **14.3%**.
 
 ## What does trade facilitation actually include?
 
